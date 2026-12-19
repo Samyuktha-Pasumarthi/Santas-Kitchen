@@ -1,0 +1,21 @@
+.plaid-bg {
+  min-height: 100vh;
+  width: 100%;
+  background-color: var(--burgundy-deep);
+  background-image:
+    
+    url("../assets/images/plaid_no_watermark.png");
+  background-size: cover;
+  background-position: center;
+  background-repeat: no-repeat;
+  background-attachment: fixed;
+}
+
+@media (max-width: 768px) {
+  .plaid-bg {
+    background-image:
+     
+      url("../assets/images/plaid_mobile_no_watermark.png");
+    background-attachment: scroll;
+  }
+}

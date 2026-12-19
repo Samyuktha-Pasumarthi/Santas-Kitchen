@@ -1,0 +1,13 @@
+:root {
+  --green: #053721;
+  --green-hover: #065a36;
+  --white: #FFFFFF;
+  --cream: #FFF4E6;
+  --cream-muted: rgba(255, 244, 230, 0.88);
+  --burgundy-deep: #2B0A0D;
+  --overlay-dark: rgba(20, 4, 6, 0.45);
+
+  --font-script: "New Icon Script", cursive;
+  --font-serif: "Instrument Serif", Georgia, serif;
+  --font-sans: "Poppins", sans-serif;
+}
