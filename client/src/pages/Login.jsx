@@ -1,6 +1,7 @@
 import { useState } from "react";
 import { Link, useNavigate } from "react-router-dom";
 import "./Auth.css";
+import { API_URL } from "../config";
 
 export default function Login() {
   const navigate = useNavigate();

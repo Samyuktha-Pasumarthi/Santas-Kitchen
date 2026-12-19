@@ -1,6 +1,7 @@
 import { useState, useEffect } from "react";
 import { useNavigate, useLocation } from "react-router-dom"; // <-- add useLocation
 import "./Kitchen.css";
+import { API_URL } from "../config";
 
 const DIETARY_OPTIONS = [
   "Vegetarian",

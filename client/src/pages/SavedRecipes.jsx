@@ -1,6 +1,7 @@
 import { useState, useEffect } from "react";
 import { useNavigate } from "react-router-dom";
 import "./SavedRecipes.css";
+import { API_URL } from "../config";
 
 export default function SavedRecipes() {
   const navigate = useNavigate();
