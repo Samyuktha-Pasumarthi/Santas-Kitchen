@@ -1,6 +1,6 @@
 import { useState, useEffect } from "react";
 import { useNavigate } from "react-router-dom";
-import "./Pantry.css";
+import "./pantry.css";
 
 const PANTRY_CATEGORIES = [
   {
