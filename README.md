@@ -149,7 +149,7 @@ Open `http://localhost:5173` in your browser.
 
 | Screen / Flow | Description | Preview |
 | --- | --- | --- |
-| Landing & Navbar | Vintage burgundy harlequin theme, custom logo, notched bookmark Saved Recipes button, Santa-hat login icon | ![Landing Page](docs/landing.png) |
+| Landing & Navbar | Vintage burgundy harlequin theme, custom logo, notched bookmark Saved Recipes button, Santa-hat login icon | ![Landing Page](docs/screenshots/landing.png) |
 | Pantry & Preferences | Ingredient input and kitchen preference selection | ![Pantry](docs/screenshots/pantry.png) |
 | Simmering Loader | Animated candy-cane loading screen while Gemini generates the recipe | ![Loading](docs/screenshots/loading.png) |
 | Maroon Envelope Reveal | Interactive recipe card unwrapped inside the maroon envelope | ![Envelope Reveal](docs/screenshots/envelope.png) |
