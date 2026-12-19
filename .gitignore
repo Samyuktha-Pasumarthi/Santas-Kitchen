@@ -34,7 +34,7 @@ node_modules/
 # Build output
 dist/
 build/
-
+client/dist/
 # Logs & OS files
 *.log
 .DS_Store

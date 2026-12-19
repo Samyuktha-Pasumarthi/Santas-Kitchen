@@ -1,0 +1,201 @@
+.saved-page {
+  min-height: 100vh;
+  padding: 8.5rem 1.5rem 4rem;
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  background-image: url("../assets/images/plaid_no_watermark.png");
+  background-size: cover;
+  background-position: center;
+  background-attachment: fixed;
+}
+
+@media (max-width: 768px) {
+  .saved-page {
+    padding: 7rem 0.9rem 3rem;
+    background-image: url("../assets/images/plaid_mobile_no_watermark.png");
+    background-attachment: scroll;
+  }
+}
+
+.saved-header-card {
+  width: 100%;
+  max-width: 1080px;
+  background-color: #141414;
+
+  overflow: hidden;
+  text-align: center;
+  margin-bottom: 2.25rem;
+  box-shadow: 0 14px 32px rgba(0, 0, 0, 0.28);
+  padding: 6px;
+  background-image: repeating-linear-gradient(
+    -45deg,
+    #8b131c 0px,
+    #8b131c 12px,
+    #faf1de 12px,
+    #faf1de 24px
+  );
+}
+
+.saved-header-body {
+  background-color: #141414;
+
+  padding: 1.75rem 1.5rem;
+}
+
+.saved-candy-top {
+  display: none;
+}
+
+.saved-title {
+  font-family: "Instrument Serif", Georgia, serif;
+  font-size: clamp(2.1rem, 4vw, 3rem);
+  color: #faf1de;
+  margin: 0 0 0.35rem;
+}
+
+.saved-subtitle {
+  font-family: "Poppins", sans-serif;
+  font-size: 0.95rem;
+  color: #d9cbb6;
+  margin: 0;
+}
+
+.saved-empty-card {
+  width: 100%;
+  max-width: 560px;
+  background-color: #141414;
+  color: #faf1de;
+  border: 6px solid transparent;
+  border-radius: 10px;
+  padding: 2.5rem 2rem;
+  text-align: center;
+  box-shadow: 0 14px 32px rgba(0, 0, 0, 0.28);
+  border-image: repeating-linear-gradient(
+      -45deg,
+      #8b131c 0px,
+      #8b131c 12px,
+      #faf1de 12px,
+      #faf1de 24px
+    )
+    6;
+}
+
+.saved-empty-text {
+  font-family: "Poppins", sans-serif;
+  font-size: 0.98rem;
+  color: #faf1de;
+  margin: 0 0 1.4rem;
+}
+
+.saved-error-text {
+  font-family: "Poppins", sans-serif;
+  font-size: 0.95rem;
+  color: #ff9c9c;
+  margin: 0;
+}
+
+.saved-action-btn {
+  font-family: "Poppins", sans-serif;
+  font-weight: 600;
+  font-size: 0.95rem;
+  background-color: #044529;
+  color: #faf1de;
+  border: none;
+  border-radius: 999px;
+  padding: 0.75rem 2rem;
+  cursor: pointer;
+}
+
+/* Side-by-side black cards grid */
+.saved-grid {
+  width: 100%;
+  max-width: 1080px;
+  display: grid;
+  grid-template-columns: repeat(auto-fill, minmax(290px, 1fr));
+  gap: 1.75rem;
+}
+
+/* Candy-cane bordered black card */
+.saved-black-card {
+  border-radius: 14px;
+  padding: 8px;
+  cursor: pointer;
+  background: repeating-linear-gradient(
+    -45deg,
+    #8b131c 0px,
+    #8b131c 12px,
+    #ffffff 12px,
+    #ffffff 24px
+  );
+  box-shadow: 0 14px 28px rgba(0, 0, 0, 0.28);
+  transition: transform 0.16s ease, box-shadow 0.16s ease;
+}
+
+.saved-black-card:hover {
+  transform: translateY(-5px);
+  box-shadow: 0 20px 38px rgba(0, 0, 0, 0.38);
+}
+
+.saved-card-inner {
+  background-color: #141414;
+  border-radius: 8px;
+  padding: 1.5rem 1.4rem 1.3rem;
+  height: 100%;
+  box-sizing: border-box;
+  display: flex;
+  flex-direction: column;
+}
+
+.saved-meta {
+  font-family: "Courier Prime", "Courier New", monospace;
+  font-size: 0.8rem;
+  color: #7ee0ad;
+  margin: 0 0 0.5rem;
+}
+
+.saved-card-title {
+  font-family: "Instrument Serif", Georgia, serif;
+  font-size: 1.75rem;
+  color: #faf1de;
+  margin: 0 0 0.5rem;
+  line-height: 1.15;
+}
+
+.saved-card-desc {
+  font-family: "Poppins", sans-serif;
+  font-size: 0.88rem;
+  color: #cfc4b3;
+  margin: 0 0 1.25rem;
+  flex: 1;
+}
+
+.saved-card-footer {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  border-top: 1px dashed #3d352e;
+  padding-top: 0.85rem;
+}
+
+.saved-read-link {
+  font-family: "Poppins", sans-serif;
+  font-size: 0.86rem;
+  font-weight: 600;
+  color: #faf1de;
+}
+
+.saved-delete-btn {
+  font-family: "Poppins", sans-serif;
+  font-size: 0.8rem;
+  background: transparent;
+  border: 1px solid #c96464;
+  color: #ffadad;
+  border-radius: 999px;
+  padding: 0.25rem 0.8rem;
+  cursor: pointer;
+}
+
+.saved-delete-btn:hover {
+  background-color: rgba(201, 100, 100, 0.2);
+}

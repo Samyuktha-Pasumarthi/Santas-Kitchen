@@ -1,6 +1,7 @@
+import React, { useState, useEffect } from "react";
+import { Link, useLocation } from "react-router-dom";
+import "./Navbar.css";
 
-import React from "react";
-import { Link } from "react-router-dom";
 // 1. Santa's Kitchen Brand Logo SVG
 function BrandLogo() {
   return (
@@ -14,7 +15,7 @@ function BrandLogo() {
       {/* Outer circular badge */}
       <circle cx="50" cy="50" r="46" fill="#044529" stroke="#E6C687" strokeWidth="3" />
       <circle cx="50" cy="50" r="41" fill="#7A1C24" stroke="#E6C687" strokeWidth="1.5" />
-      
+
       {/* Golden stars & decorative holly */}
       <circle cx="50" cy="50" r="37" fill="none" stroke="#E6C687" strokeDasharray="3 3" />
       <path d="M 22,50 Q 18,48 20,44 Q 24,45 23,48" fill="#E6C687" />
@@ -22,7 +23,6 @@ function BrandLogo() {
       <polygon points="50,11 52,16 57,16 53,19 55,24 50,21 45,24 47,19 43,16 48,16" fill="#E6C687" />
 
       {/* Santa's Chef Hat & Face */}
-      {/* Chef Toque */}
       <path d="M 37,35 C 33,26 43,21 47,24 C 50,18 58,19 61,24 C 66,24 67,29 63,35 Z" fill="#FFF4E6" stroke="#4A0E17" strokeWidth="1.5" />
       <path d="M 37,35 H 63 V 40 H 37 Z" fill="#E6C687" stroke="#4A0E17" strokeWidth="1.5" />
       <circle cx="43" cy="37.5" r="2" fill="#7A1C24" />
@@ -49,43 +49,34 @@ function BrandLogo() {
   );
 }
 
-// 2. Saved Recipes (Cozy Cookbook with Bookmark & Ribbon) SVG
+// 2. Saved Recipes (Bookmark outline matching your image) SVG
 function SavedIcon() {
   return (
     <svg
-      width="24"
-      height="24"
+      width="20"
+      height="20"
       viewBox="0 0 24 24"
       fill="none"
+      stroke="#FFF4E6"
+      strokeWidth="2.1"
+      strokeLinecap="round"
+      strokeLinejoin="round"
       className="navbar-icon"
     >
-      {/* Book cover */}
-      <rect x="3" y="2" width="16" height="20" rx="2" fill="#7A1C24" stroke="#FFF4E6" strokeWidth="1.5" />
-      {/* Book spine details */}
-      <rect x="3" y="2" width="3" height="20" fill="#4A0E17" />
-      <line x1="6" y1="2" x2="6" y2="22" stroke="#E6C687" strokeWidth="1" />
-      {/* Pages edge on right */}
-      <path d="M 19,3 H 21 V 21 H 19 Z" fill="#FFF4E6" opacity="0.85" />
-      {/* Holly / Star on cover */}
-      <polygon points="11.5,6.5 12.5,9 15,9 13,10.5 13.8,13 11.5,11.5 9.2,13 10,10.5 8,9 10.5,9" fill="#E6C687" />
-      <circle cx="11.5" cy="15" r="1.5" fill="#FFF4E6" />
-      <circle cx="14" cy="15" r="1" fill="#E6C687" />
-      <circle cx="9" cy="15" r="1" fill="#E6C687" />
-      {/* Bookmark ribbon hanging down */}
-      <path d="M 14,21 V 24 L 16.5,22.5 L 19,24 V 21 Z" fill="#FF3344" />
+      <path d="M5 7a4 4 0 0 1 4-4h6a4 4 0 0 1 4 4v14l-7-5-7 5V7z" />
     </svg>
   );
 }
 
-// 3. Login User Badge with Santa Hat SVG
+// 3. Login User Badge with Santa Hat SVG (bigger!)
 function LoginIcon() {
   return (
     <svg
-      width="24"
-      height="24"
+      width="30"
+      height="30"
       viewBox="0 0 24 24"
       fill="none"
-      className="navbar-icon"
+      className="navbar-icon navbar-login-icon"
     >
       {/* Circular border */}
       <circle cx="12" cy="12" r="10" stroke="#FFF4E6" strokeWidth="1.5" />
@@ -107,21 +98,41 @@ function LoginIcon() {
 }
 
 function Navbar() {
+  const location = useLocation();
+  const [userName, setUserName] = useState("");
+
+  useEffect(() => {
+    const storedUser = localStorage.getItem("user");
+    const token = localStorage.getItem("token");
+
+    if (token && storedUser) {
+      try {
+        const parsed = JSON.parse(storedUser);
+        setUserName(parsed.name || "Chef");
+      } catch {
+        setUserName("");
+      }
+    } else {
+      setUserName("");
+    }
+  }, [location.pathname]);
+
   return (
     <header className="navbar">
-      <a href="/" className="navbar-brand">
+      <Link to="/" className="navbar-brand">
         <BrandLogo />
         <span className="navbar-title">Santa&apos;s Kitchen</span>
-      </a>
+      </Link>
 
       <nav className="navbar-links">
-        <Link to="/saved" className="navbar-link">
+        <Link to="/saved" className="navbar-link navbar-btn">
           <SavedIcon />
           <span>Saved Recipes</span>
         </Link>
-        <Link to="/login" className="navbar-link">
+
+        <Link to="/login" className="navbar-link navbar-btn">
           <LoginIcon />
-          <span>Login</span>
+          <span>{userName || "Login"}</span>
         </Link>
       </nav>
     </header>

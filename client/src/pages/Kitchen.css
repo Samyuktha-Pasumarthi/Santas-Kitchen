@@ -1,0 +1,467 @@
+/* Full-page harlequin background */
+.kitchen-page {
+  min-height: 100vh;
+  padding: 7.5rem 1.25rem 4rem;
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  background-image: url("../assets/images/argyle_desktop.png");
+  background-size: cover;
+  background-position: center;
+  background-attachment: fixed;
+}
+
+@media (max-width: 768px) {
+  .kitchen-page {
+    padding: 6.5rem 0.85rem 3rem;
+    background-image: url("../assets/images/argyle_mobile.png");
+    background-attachment: scroll;
+  }
+}
+
+/* Beige card (matches Pantry) */
+.kitchen-beige-card {
+  width: 100%;
+  max-width: 740px;
+  background-color: #faf1de;
+  border: 1.5px solid #c9b99b;
+  border-radius: 14px;
+  overflow: hidden;
+  box-shadow: 0 18px 40px rgba(36, 12, 12, 0.35),
+    0 4px 12px rgba(0, 0, 0, 0.15);
+}
+
+.kitchen-candy-top {
+  height: 10px;
+  width: 100%;
+  background: repeating-linear-gradient(
+    -45deg,
+    #7a121b,
+    #7a121b 10px,
+    #faf1de 10px,
+    #faf1de 20px
+  );
+  border-bottom: 1px solid #d5c5a7;
+}
+
+.kitchen-card-body {
+  padding: 2rem 2.25rem 2.25rem;
+}
+
+@media (max-width: 640px) {
+  .kitchen-card-body {
+    padding: 1.4rem 1.15rem 1.75rem;
+  }
+}
+
+.kitchen-heading {
+  font-family: "Poppins", sans-serif;
+  font-weight: 700;
+  font-size: clamp(1.5rem, 2.8vw, 2rem);
+  color: #6d1018;
+  margin: 0 0 0.35rem;
+}
+
+.kitchen-subheading {
+  font-family: "Poppins", sans-serif;
+  font-size: 0.92rem;
+  color: #5c4636;
+  margin: 0 0 1.4rem;
+}
+
+.kitchen-error {
+  background: #fdecec;
+  border: 1px solid #c96464;
+  color: #7a121b;
+  padding: 0.65rem 0.9rem;
+  border-radius: 8px;
+  font-family: "Poppins", sans-serif;
+  font-size: 0.88rem;
+  margin-bottom: 1rem;
+}
+
+.kitchen-group {
+  margin: 1rem 0;
+}
+
+.kitchen-group-title {
+  font-family: "Poppins", sans-serif;
+  font-weight: 600;
+  font-size: 1.05rem;
+  color: #4f201e;
+  margin: 0 0 0.7rem;
+}
+
+.kitchen-group-label {
+  font-family: "Poppins", sans-serif;
+  font-size: 0.84rem;
+  color: #6b5444;
+  margin: 0 0 0.75rem;
+}
+
+.kitchen-divider {
+  border-top: 1px solid #dfd1b8;
+  margin: 1.2rem 0;
+}
+
+/* Multi-select Dietary Pills */
+.kitchen-pill-row {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 0.55rem;
+}
+
+.diet-pill {
+  font-family: "Poppins", sans-serif;
+  font-size: 0.86rem;
+  font-weight: 500;
+  color: #4a3525;
+  background-color: #fffdf8;
+  border: 1px solid #b9a489;
+  border-radius: 999px;
+  padding: 0.45rem 1rem;
+  cursor: pointer;
+  transition: all 0.16s ease;
+}
+
+.diet-pill:hover {
+  border-color: #044529;
+}
+
+.diet-pill--active {
+  background-color: #044529;
+  border-color: #044529;
+  color: #faf1de;
+}
+
+/* Radio Lists */
+.kitchen-radio-list {
+  display: flex;
+  flex-direction: column;
+  gap: 0.55rem;
+}
+
+.kitchen-radio-item {
+  display: inline-flex;
+  align-items: center;
+  gap: 0.65rem;
+  font-family: "Poppins", sans-serif;
+  font-size: 0.92rem;
+  color: #3f2d21;
+  cursor: pointer;
+}
+
+.kitchen-radio-item input[type="radio"] {
+  accent-color: #6d1018;
+  width: 17px;
+  height: 17px;
+  cursor: pointer;
+}
+
+/* Extra Ingredients Input */
+.kitchen-textarea {
+  width: 100%;
+  box-sizing: border-box;
+  font-family: "Courier Prime", "Courier New", monospace;
+  font-size: 0.9rem;
+  color: #3f2d21;
+  background-color: #fffdf8;
+  border: 1px solid #c9b99b;
+  border-radius: 8px;
+  padding: 0.75rem 0.95rem;
+  resize: vertical;
+  outline: none;
+}
+
+.kitchen-textarea:focus {
+  border-color: #6d1018;
+}
+
+.kitchen-cta-wrap {
+  display: flex;
+  justify-content: center;
+  margin-top: 1.75rem;
+}
+
+.start-cooking-btn {
+  font-family: "Poppins", sans-serif;
+  font-weight: 600;
+  font-size: 1rem;
+  background-color: #6d1018;
+  color: #faf1de;
+  border: none;
+  border-radius: 999px;
+  padding: 0.85rem 2.6rem;
+  cursor: pointer;
+  box-shadow: 0 6px 16px rgba(109, 16, 24, 0.3);
+  transition: background-color 0.16s ease, transform 0.12s ease;
+}
+
+.start-cooking-btn:hover {
+  background-color: #540b11;
+  transform: translateY(-1px);
+}
+
+/* 2. Candy-Cane Loading State */
+.loading-body {
+  padding: 3.5rem 2rem;
+  text-align: center;
+}
+
+.loading-title {
+  font-family: "Instrument Serif", Georgia, serif;
+  font-size: clamp(2rem, 4vw, 2.75rem);
+  color: #044529;
+  margin: 0 0 0.5rem;
+}
+
+.loading-phrase {
+  font-family: "Instrument Serif", Georgia, serif;
+  font-style: italic;
+  font-size: 1.25rem;
+  color: #6d1018;
+  margin: 0 0 2rem;
+  min-height: 1.6em;
+}
+
+.candy-progress-track {
+  width: 100%;
+  max-width: 520px;
+  height: 18px;
+  margin: 0 auto 0.75rem;
+  background-color: #fffdf8;
+  border: 1.5px solid #9f7968;
+  border-radius: 999px;
+  overflow: hidden;
+}
+
+.candy-progress-fill {
+  height: 100%;
+  border-radius: 999px;
+  background: repeating-linear-gradient(
+    -45deg,
+    #8b131c,
+    #8b131c 12px,
+    #ffffff 12px,
+    #ffffff 24px
+  );
+  background-size: 34px 34px;
+  animation: candy-scroll 0.9s linear infinite;
+  transition: width 0.25s ease;
+}
+
+@keyframes candy-scroll {
+  from {
+    background-position: 0 0;
+  }
+  to {
+    background-position: 34px 0;
+  }
+}
+
+.loading-pct {
+  font-family: "Courier Prime", "Courier New", monospace;
+  font-size: 0.85rem;
+  font-weight: 700;
+  color: #5c4636;
+}
+
+/* 3. Maroon Envelope + Scrollable White Postage-Stamp Recipe Card */
+.envelope-stage {
+  width: 100%;
+  max-width: 680px;
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  padding-top: 2rem;
+}
+
+.maroon-envelope {
+  position: relative;
+  width: 100%;
+  padding: 2.75rem 1.75rem 0;
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+}
+
+.envelope-back-flap {
+  position: absolute;
+  top: 0;
+  left: 50%;
+  transform: translateX(-50%);
+  width: 92%;
+  height: 110px;
+  background-color: #8f2218;
+  clip-path: polygon(50% 0%, 100% 100%, 0% 100%);
+  border-radius: 12px 12px 0 0;
+  z-index: 1;
+}
+
+/* White scalloped postage-stamp recipe card */
+.recipe-stamp-card {
+  position: relative;
+  z-index: 2;
+  width: 90%;
+  max-height: 460px;
+  overflow-y: auto;
+  background-color: #fffdf9;
+  padding: 2rem 2rem 4.5rem;
+  box-shadow: 0 10px 28px rgba(0, 0, 0, 0.25);
+  border: 6px dotted #faf1de;
+  outline: 1px solid #d9cbb6;
+  outline-offset: -6px;
+}
+
+.recipe-stamp-card::-webkit-scrollbar {
+  width: 6px;
+}
+
+.recipe-stamp-card::-webkit-scrollbar-thumb {
+  background-color: #c9b99b;
+  border-radius: 999px;
+}
+
+.recipe-stamp-inner {
+  text-align: center;
+}
+
+.recipe-time-line {
+  font-family: "Courier Prime", "Courier New", monospace;
+  font-size: 0.85rem;
+  color: #044529;
+  margin: 0 0 0.6rem;
+}
+
+.recipe-stamp-title {
+  font-family: "Instrument Serif", Georgia, serif;
+  font-size: clamp(1.9rem, 4vw, 2.5rem);
+  color: #8f2218;
+  margin: 0 0 0.75rem;
+  line-height: 1.1;
+}
+
+.recipe-pill-banner {
+  display: inline-block;
+  background-color: #044529;
+  color: #faf1de;
+  font-family: "Poppins", sans-serif;
+  font-size: 0.82rem;
+  font-weight: 500;
+  padding: 0.35rem 1.4rem;
+  border-radius: 999px;
+  margin-bottom: 1rem;
+}
+
+.recipe-stamp-desc {
+  font-family: "Poppins", sans-serif;
+  font-size: 0.92rem;
+  color: #4a3525;
+  margin: 0 0 1.4rem;
+}
+
+.recipe-section {
+  text-align: left;
+  margin-top: 1.25rem;
+  border-top: 1px dashed #d5c5a7;
+  padding-top: 1rem;
+}
+
+.recipe-section h3 {
+  font-family: "Poppins", sans-serif;
+  font-size: 0.92rem;
+  text-transform: uppercase;
+  letter-spacing: 0.06em;
+  color: #6d1018;
+  margin: 0 0 0.6rem;
+}
+
+.recipe-section ul,
+.recipe-section ol {
+  font-family: "Poppins", sans-serif;
+  font-size: 0.9rem;
+  color: #3f2d21;
+  padding-left: 1.35rem;
+  margin: 0;
+  display: flex;
+  flex-direction: column;
+  gap: 0.4rem;
+}
+
+/* Front maroon envelope pocket */
+.envelope-front-pocket {
+  position: relative;
+  z-index: 3;
+  width: 100%;
+  margin-top: -85px;
+  padding: 6rem 2.5rem 3.5rem;
+  background: linear-gradient(180deg, #8f2218 0%, #5a1811 100%);
+  border-radius: 0 0 18px 18px;
+  border-left: 12px solid transparent;
+  border-right: 12px solid transparent;
+  border-bottom: 12px solid transparent;
+  border-image: repeating-linear-gradient(
+      -45deg,
+      #faf1de 0px,
+      #faf1de 14px,
+      #8f1313 28px,
+      #131414 28px,
+     
+      #0a0a0a 32px
+    )
+    12;
+  box-shadow: 0 24px 48px rgba(30, 6, 8, 0.52);
+  display: flex;
+  justify-content: center;
+  clip-path: polygon(0 0, 50% 24%, 100% 0, 100% 100%, 0 100%);
+}
+/* Beige Save Recipe button with bookmark icon */
+.save-envelope-btn {
+  display: inline-flex;
+  align-items: center;
+  gap: 0.55rem;
+  background-color: #faf1de;
+  color: #6d1018;
+  border: 1.5px solid #c9b99b;
+  border-radius: 999px;
+  padding: 0.65rem 1.5rem;
+  font-family: "Poppins", sans-serif;
+  font-weight: 600;
+  font-size: 0.95rem;
+  cursor: pointer;
+  box-shadow: 0 4px 12px rgba(0, 0, 0, 0.25);
+  transition: transform 0.14s ease, background-color 0.16s ease;
+}
+
+.save-envelope-btn:hover:not(:disabled) {
+  background-color: #fffaf0;
+  transform: translateY(-2px);
+}
+
+.save-envelope-btn:disabled {
+  opacity: 0.88;
+  cursor: default;
+}
+
+.save-bookmark-icon {
+  width: 18px;
+  height: 18px;
+}
+
+.cook-again-btn {
+  margin-top: 1.5rem;
+  background-color: #faf1de;
+  color: #6d1018;
+  border: none;
+  border-radius: 999px;
+  padding: 0.7rem 1.6rem;
+  font-family: "Poppins", sans-serif;
+  font-size: 0.9rem;
+  font-weight: 500;
+  cursor: pointer;
+  box-shadow: 0 6px 16px rgba(0, 0, 0, 0.25);
+}
+
+.cook-again-btn:hover {
+  opacity: 0.92;
+}

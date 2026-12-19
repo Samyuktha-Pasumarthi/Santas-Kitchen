@@ -1,0 +1,59 @@
+.navbar-links {
+  display: flex;
+  align-items: center;
+  gap: 1.5rem; /* increased spacing between both buttons */
+}
+
+/* Rounded black rectangular buttons with identical height */
+.navbar-btn {
+  display: inline-flex;
+  align-items: center;
+  justify-content: center;
+  gap: 0.55rem;
+  height: 46px; /* locks both buttons to the exact same height */
+  padding: 0 1.15rem;
+  box-sizing: border-box;
+  background-color: #141414;
+  color: #fff4e6;
+  border: 1.5px solid #2e2e2e;
+  border-radius: 10px;
+  text-decoration: none;
+  font-family: "Poppins", sans-serif;
+  font-size: 0.92rem;
+  font-weight: 500;
+  line-height: 1;
+  box-shadow: 0 4px 12px rgba(0, 0, 0, 0.25);
+  transition: background-color 0.15s ease, transform 0.12s ease;
+}
+
+.navbar-btn:hover {
+  background-color: #262626;
+  transform: translateY(-1px);
+}
+
+.navbar-icon {
+  flex-shrink: 0;
+}
+
+.navbar-login-icon {
+  width: 30px;
+  height: 30px;
+}
+
+@media (max-width: 640px) {
+  .navbar-links {
+    gap: 0.75rem;
+  }
+
+  .navbar-btn {
+    height: 38px;
+    padding: 0 0.75rem;
+    font-size: 0.8rem;
+    gap: 0.35rem;
+  }
+
+  .navbar-login-icon {
+    width: 24px;
+    height: 24px;
+  }
+}

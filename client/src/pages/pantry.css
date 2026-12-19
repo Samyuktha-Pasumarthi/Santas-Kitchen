@@ -1,0 +1,288 @@
+/* Full-page striped background */
+.pantry-page {
+  min-height: 100vh;
+  padding: 20rem 1.25rem 4rem; /* was 2.5rem — clears the fixed navbar */
+  display: flex;
+  justify-content: center;
+  align-items: flex-start;
+  background-image: url("../assets/images/stripes_desktop_no_watermark.png");
+  background-size: cover;
+  background-position: center;
+  background-attachment: fixed;
+}
+
+@media (max-width: 768px) {
+  .pantry-page {
+    padding: 6.5rem 0.75rem 3rem; /* was 1.5rem */
+    background-image: url("../assets/images/stripes_mobile_no_watermark.png");
+    background-attachment: scroll;
+  }
+}
+
+/* Main beige dispatch card */
+.pantry-card {
+  width: 100%;
+  max-width: 980px;
+
+  background-color: #faf1de;
+  border: 1.5px solid #c9b99b;
+  border-radius: 14px;
+  overflow: hidden;
+  box-shadow: 0 18px 40px rgba(36, 12, 12, 0.35),
+    0 4px 12px rgba(0, 0, 0, 0.15);
+}
+
+/* Vintage candy-stripe top accent bar */
+.pantry-candy-bar {
+  height: 10px;
+  width: 100%;
+  background: repeating-linear-gradient(
+    -45deg,
+    #7a121b,
+    #7a121b 10px,
+    #faf1de 10px,
+    #faf1de 20px
+  );
+  border-bottom: 1px solid #d5c5a7;
+}
+
+.pantry-inner {
+  padding: 2.25rem 2.5rem 2.5rem;
+}
+
+@media (max-width: 640px) {
+  .pantry-inner {
+    padding: 1.5rem 1.15rem 1.75rem;
+  }
+}
+
+/* Header */
+.pantry-header {
+  display: flex;
+  justify-content: space-between;
+  align-items: flex-start;
+  gap: 1rem;
+  flex-wrap: wrap;
+  margin-bottom: 1.75rem;
+}
+
+.pantry-title {
+  font-family: "Poppins", sans-serif;
+  font-weight: 700;
+  font-size: clamp(1.75rem, 3vw, 2.35rem);
+  color: #6d1018;
+  margin: 0 0 0.35rem;
+  line-height: 1.2;
+}
+
+.pantry-subtitle {
+  font-family: "Poppins", sans-serif;
+  font-size: 0.92rem;
+  color: #5c4636;
+  margin: 0;
+}
+
+.pantry-count-badge {
+  font-family: "Courier Prime", "Courier New", monospace;
+  font-size: 0.78rem;
+  font-weight: 700;
+  letter-spacing: 0.06em;
+  color: #6d1018;
+  border: 1.5px solid #9f7968;
+  background-color: #fffaf0;
+  padding: 0.45rem 0.9rem;
+  border-radius: 4px;
+  white-space: nowrap;
+}
+
+/* 2x2 Category Grid */
+.pantry-grid {
+  display: grid;
+  grid-template-columns: repeat(2, 1fr);
+  gap: 1.25rem;
+  margin-bottom: 1.5rem;
+}
+
+@media (max-width: 768px) {
+  .pantry-grid {
+    grid-template-columns: 1fr;
+  }
+}
+
+.pantry-category-card {
+  background-color: #fffaf0;
+  border: 1px solid #d5c7ad;
+  border-radius: 10px;
+  padding: 1.25rem 1.35rem;
+}
+
+.pantry-category-title {
+  font-family: "Courier Prime", "Courier New", monospace;
+  font-size: 0.88rem;
+  font-weight: 700;
+  letter-spacing: 0.08em;
+  color: #4f201e;
+  margin: 0 0 0.95rem;
+}
+
+.pantry-chips {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 0.55rem;
+}
+
+.pantry-chip {
+  font-family: "Courier Prime", "Courier New", monospace;
+  font-size: 0.82rem;
+  color: #4a3525;
+  background-color: #fffdf8;
+  border: 1px solid #b9a489;
+  border-radius: 8px;
+  padding: 0.4rem 0.78rem;
+  cursor: pointer;
+  transition: all 0.16s ease;
+}
+
+.pantry-chip:hover {
+  border-color: #6d1018;
+  background-color: #f6ebe6;
+}
+
+.pantry-chip--active {
+  background-color: #6d1018;
+  border-color: #6d1018;
+  color: #faf1de;
+  box-shadow: 0 2px 6px rgba(109, 16, 24, 0.25);
+}
+
+/* Custom Input Row */
+.pantry-input-row {
+  display: flex;
+  gap: 0.85rem;
+  margin-bottom: 1.5rem;
+}
+
+@media (max-width: 640px) {
+  .pantry-input-row {
+    flex-direction: column;
+  }
+}
+
+.pantry-input {
+  flex: 1;
+  font-family: "Courier Prime", "Courier New", monospace;
+  font-size: 0.88rem;
+  color: #3f2d21;
+  background-color: #fffdf8;
+  border: 1px solid #d0c1a5;
+  border-radius: 8px;
+  padding: 0.8rem 1rem;
+  outline: none;
+}
+
+.pantry-input:focus {
+  border-color: #6d1018;
+}
+
+.pantry-add-btn {
+  font-family: "Instrument Serif", Georgia, serif;
+  font-size: 1.1rem;
+  letter-spacing: 0.02em;
+  background-color: #044529;
+  color: #faf1de;
+  border: none;
+  border-radius: 999px;
+  padding: 0.7rem 1.65rem;
+  cursor: pointer;
+  transition: transform 0.12s ease, opacity 0.16s ease;
+}
+
+.pantry-add-btn:hover {
+  opacity: 0.92;
+  transform: translateY(-1px);
+}
+
+/* Selected Ingredients Board */
+.selected-board {
+  background-color: #fffaf0;
+  border: 1.5px dashed #9f7968;
+  border-radius: 10px;
+  padding: 1.2rem 1.35rem;
+  min-height: 92px;
+}
+
+.selected-board-label {
+  font-family: "Courier Prime", "Courier New", monospace;
+  font-size: 0.75rem;
+  letter-spacing: 0.09em;
+  color: #7c6252;
+  margin: 0 0 0.75rem;
+}
+
+.selected-board-empty {
+  font-family: "Instrument Serif", Georgia, serif;
+  font-style: italic;
+  font-size: 1.12rem;
+  color: #7b6656;
+  margin: 0;
+}
+
+.selected-board-chips {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 0.55rem;
+}
+
+.selected-chip {
+  display: inline-flex;
+  align-items: center;
+  gap: 0.45rem;
+  font-family: "Courier Prime", "Courier New", monospace;
+  font-size: 0.84rem;
+  color: #4a3525;
+  background-color: #fffdf8;
+  border: 1px solid #9f8b70;
+  border-radius: 8px;
+  padding: 0.35rem 0.65rem 0.35rem 0.8rem;
+}
+
+.selected-chip-remove {
+  background: none;
+  border: none;
+  color: #7a121b;
+  font-size: 1.05rem;
+  line-height: 1;
+  cursor: pointer;
+  padding: 0 2px;
+}
+
+.selected-chip-remove:hover {
+  color: #3d070c;
+}
+
+/* Bottom Burgundy CTA */
+.pantry-cta-wrap {
+  display: flex;
+  justify-content: center;
+  margin-top: 1.85rem;
+}
+
+.pantry-kitchen-btn {
+  font-family: "Poppins", sans-serif;
+  font-weight: 600;
+  font-size: 1rem;
+  letter-spacing: 0.02em;
+  background-color: #6d1018;
+  color: #faf1de;
+  border: none;
+  border-radius: 999px;
+  padding: 0.85rem 2.35rem;
+  cursor: pointer;
+  box-shadow: 0 6px 16px rgba(109, 16, 24, 0.3);
+  transition: background-color 0.16s ease, transform 0.12s ease;
+}
+
+.pantry-kitchen-btn:hover {
+  background-color: #540b11;
+  transform: translateY(-1px);
+}
