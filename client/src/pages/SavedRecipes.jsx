@@ -19,7 +19,7 @@ export default function SavedRecipes() {
 
     const fetchRecipes = async () => {
       try {
-        const res = await fetch("http://localhost:5000/api/recipes", {
+        const res = await fetch(`${API_URL}/api/recipes`, {
           headers: { Authorization: `Bearer ${token}` },
         });
         if (!res.ok) throw new Error("Could not load your saved recipes.");
