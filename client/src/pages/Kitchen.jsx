@@ -107,7 +107,7 @@ export default function Kitchen() {
     setSaved(false);
 
     try {
-      const res = await fetch("http://localhost:5000/api/ai/suggest", {
+      const res = await fetch(`${API_URL}/api/ai/suggest`, {
         method: "POST",
         headers: { "Content-Type": "application/json" },
         body: JSON.stringify({
@@ -143,7 +143,7 @@ export default function Kitchen() {
     }
 
     try {
-      const res = await fetch("http://localhost:5000/api/recipes", {
+      const res = await fetch(`${API_URL}/api/recipes`, {
         method: "POST",
         headers: {
           "Content-Type": "application/json",
